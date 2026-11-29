@@ -248,3 +248,11 @@ footer p{margin:0;color:#B8C7DA}
 @media (max-width:700px){.flow-arrow{transform:rotate(90deg);margin:0 auto}.hero2{padding-top:40px}.cta2 .box{padding:36px 20px}}
 html{scroll-padding-top:84px}
 .toc{top:96px}
+/* ===== v7 : téléchargement de l'application ===== */
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.btn-store{gap:12px;min-height:56px;padding:0 24px;background:#fff;color:#0F2945;line-height:1.15}
+.btn-store:hover{background:#E8F0FB;color:#0F2945}
+.btn-store span{display:flex;flex-direction:column;align-items:flex-start}
+.btn-store small{font-size:12px;font-weight:600;letter-spacing:.3px;color:#3E5470}
+.stores .soon{font-size:15px;font-weight:600;color:#B8C7DA}
+.cta2 .stores{justify-content:center}
